@@ -1,0 +1,13 @@
+{
+  "name": "CalMate - Personal Calendar",
+  "short_name": "CalMate",
+  "description": "A personal calendar and event management system.",
+  "start_url": "./index.php",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4361ee",
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
